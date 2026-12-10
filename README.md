@@ -1,16 +1,19 @@
-## Hi there 👋
+# Xin chào, mình là an20112026okchx-ok 👋
 
-<!--
-**an20112026okchx-ok/an20112026okchx-ok** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Tài khoản GitHub của mình dùng để lưu trữ và chia sẻ các dự án về lập trình và công cụ kỹ thuật.
 
-Here are some ideas to get you started:
+## Dự án đang quan tâm
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Minecraft mod và công cụ dành cho server
+- Lập trình ứng dụng
+- Tự động hóa và công cụ phát triển
+
+## Công nghệ
+
+- Java
+- Fabric / Minecraft Mods
+- Git và GitHub
+
+## Liên hệ
+
+GitHub: [@an20112026okchx-ok](https://github.com/an20112026okchx-ok)
